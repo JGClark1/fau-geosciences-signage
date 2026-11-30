@@ -1,9 +1,30 @@
 {
-  "generated_at": "2026-11-29T18:42:57+00:00",
+  "generated_at": "2026-11-30T23:25:53+00:00",
   "source_feed": "https://science.nasa.gov/feed/earth-observatory/image-of-the-day/",
   "source_archive": "https://science.nasa.gov/earth/earth-observatory/image-of-the-day/",
   "item_count": 7,
   "items": [
+    {
+      "title": "Alpenglow Bathes Himalayas in Gold",
+      "publication_date": "2026-11-30",
+      "display_date": "November 30, 2026",
+      "short_description": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
+      "abstract": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow. With the Sun only two degrees above the horizon, the astronaut captured the first stage of alpenglow, an optical phenomenon that caused the upper peaks of the central Himalaya to take on a golden glow even as the surrounding valleys darkened. In this rugged stretch of the range, some peaks rise 3,000 to 6,000 meters (10,000 to 20,000 feet) above nearby valley floors. Though alpenglow also occurs on snow-free mountains, the snow accentuates the effect by reflecting more visible light than bare rock or vegetation would. According to the American Meteorological Society, alpenglow is less common at sunrise than sunset, with evening displays favoring oranges and reds and morning displays featuring more pinks and purples.",
+      "media_type": "image",
+      "media_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/alpenglow-bathes-himalayan-peaks-in-gold/ISS075-E-267074_th.jpg",
+      "video_url": "",
+      "image_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/alpenglow-bathes-himalayan-peaks-in-gold/ISS075-E-267074_th.jpg",
+      "image_alt": "Alpenglow Bathes Himalayas in Gold",
+      "instruments": [
+        "ISS",
+        "Photograph"
+      ],
+      "image_source": "ISS · Photography",
+      "article_url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
+      "source": "NASA Earth Observatory",
+      "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/alpenglow-bathes-himalayan-peaks-in-gold/ISS075-E-267074_th.jpg?fit=clip&w=1024&h=683",
+      "media_items": []
+    },
     {
       "title": "Shivelyuch Socked In",
       "publication_date": "2026-11-27",
@@ -136,28 +157,6 @@
       "article_url": "https://science.nasa.gov/earth/earth-observatory/the-stormy-southwest-pacific/",
       "source": "NASA Earth Observatory",
       "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/the-stormy-southwest-pacific--/cyclonexavier_amo_20261116_th.jpg?fit=clip&w=1024&h=683",
-      "media_items": []
-    },
-    {
-      "title": "El Niño Rains Paint the Atacama",
-      "publication_date": "2026-11-19",
-      "display_date": "November 19, 2026",
-      "short_description": "Winter precipitation helped wake dormant seeds in northern Chile, carpeting the desert with what may be the region’s most extensive flowering of the satellite era.",
-      "abstract": "Winter precipitation helped wake dormant seeds in northern Chile, carpeting the desert with what may be the region’s most extensive flowering of the satellite era. Parts of the Atacama Desert in northern Chile, normally one of the driest places on Earth, turned red-purple, green, and white in austral spring 2026 following an unusually wet winter. The rain woke seeds lying dormant in the soil, setting off what scientists say may be the most extensive desierto florido, or “flowering desert,” of the satellite era. Beginning in mid-July, a series of storm fronts fed by an atmospheric river brought one of the heaviest July rain events in decades to a long stretch of Chile, from the Atacama region south to Los Lagos, according to Chile’s national weather service (Dirección Meteorológica de Chile). Satellite data have been key to understanding the Atacama’s blooms.",
-      "media_type": "image",
-      "media_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/el-niño-rains-paint-the-atacama/atacamabloom_oli2_20261024_th.jpg",
-      "video_url": "",
-      "image_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/el-niño-rains-paint-the-atacama/atacamabloom_oli2_20261024_th.jpg",
-      "image_alt": "El Niño Rains Paint the Atacama",
-      "instruments": [
-        "Landsat 8 — OLI",
-        "Landsat 9 — OLI",
-        "Photograph"
-      ],
-      "image_source": "Landsat 8 • OLI · Landsat 9 • OLI · Photography",
-      "article_url": "https://science.nasa.gov/earth/earth-observatory/el-nino-rains-paint-the-atacama/",
-      "source": "NASA Earth Observatory",
-      "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/el-niño-rains-paint-the-atacama/atacamabloom_oli2_20261024_th.jpg?fit=clip&w=720&h=480",
       "media_items": []
     }
   ]
