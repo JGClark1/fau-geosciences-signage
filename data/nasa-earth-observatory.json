@@ -1,9 +1,62 @@
 {
-  "generated_at": "2026-11-30T23:25:53+00:00",
+  "generated_at": "2026-12-02T08:00:34+00:00",
   "source_feed": "https://science.nasa.gov/feed/earth-observatory/image-of-the-day/",
   "source_archive": "https://science.nasa.gov/earth/earth-observatory/image-of-the-day/",
   "item_count": 7,
   "items": [
+    {
+      "title": "Shades of Autumn and Winter in Japan",
+      "publication_date": "2026-12-02",
+      "display_date": "December 2, 2026",
+      "short_description": "Early-season snowfall topped mountains whose slopes were still tinged with fall color.",
+      "abstract": "Early-season snowfall topped mountains whose slopes were still tinged with fall color. A wintry blast brought a round of early-season snowfall to mountainous regions, while lower-elevation forests still displayed colorful fall foliage. On November 19, a cold air mass laden with moisture from the Sea of Japan began pushing over the Japanese archipelago from the northwest, according to news reports. Snowfall was even more widespread in northern and central regions of the country, where accumulations of up to 44 centimeters (17 inches) were reported. Signs of autumn remained in the hills, however, and the Minami Alps featured brilliant fall foliage sought out during the season of momijigari, or “red leaf hunting.” In Japan, fall color appears first in northern regions and higher elevations and then advances southward and downslope.",
+      "media_type": "image",
+      "media_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123_th.jpg",
+      "video_url": "",
+      "image_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123_th.jpg",
+      "image_alt": "Shades of Autumn and Winter in Japan",
+      "instruments": [
+        "Landsat 9 — OLI"
+      ],
+      "image_source": "Landsat 9 • OLI",
+      "article_url": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
+      "source": "NASA Earth Observatory",
+      "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123_th.jpg?fit=clip&w=1024&h=683",
+      "media_items": []
+    },
+    {
+      "title": "Nor’easter Churns Atlantic Waters",
+      "publication_date": "2026-12-01",
+      "display_date": "December 1, 2026",
+      "short_description": "Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.",
+      "abstract": "Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm. After the clouds cleared, the MODIS (Moderate Resolution Imaging Spectroradiometer) on NASA’s Terra satellite captured the image on the right, showing the coast of North Carolina, Virginia, and Maryland on November 28. The left image shows the same area on November 18, before the storm, during calmer conditions. Rivers swollen by heavy rain may also be carrying sediment and dissolved organic matter downstream and into coastal waters, adding to the discoloration. In coastal North Carolina, preliminary reports from the National Weather Service show winds reached 62 miles (100 kilometers) per hour at the Cape Hatteras Lighthouse on November 26.",
+      "media_type": "comparison",
+      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/nor’easter-churns-atlantic-waters/stormsediment_tmo_20261118.jpg?w=1440&h=1199&fit=clip",
+      "video_url": "",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/nor’easter-churns-atlantic-waters/stormsediment_tmo_20261118.jpg?w=1440&h=1199&fit=clip",
+      "image_alt": "Nor’easter Churns Atlantic Waters",
+      "instruments": [
+        "Terra — MODIS"
+      ],
+      "image_source": "Terra • MODIS",
+      "article_url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
+      "source": "NASA Earth Observatory",
+      "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/nor’easter-churns-atlantic-waters/stormsediment_tmo_20261128_th.jpg?fit=clip&w=1024&h=683",
+      "media_items": [
+        {
+          "role": "before",
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/nor’easter-churns-atlantic-waters/stormsediment_tmo_20261118.jpg?w=1440&h=1199&fit=clip",
+          "label": "BEFORE",
+          "date": "November 18, 2026"
+        },
+        {
+          "role": "after",
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/nor’easter-churns-atlantic-waters/stormsediment_tmo_20261128.jpg?w=1440&h=1199&fit=clip",
+          "label": "AFTER",
+          "date": "November 28, 2026"
+        }
+      ]
+    },
     {
       "title": "Alpenglow Bathes Himalayas in Gold",
       "publication_date": "2026-11-30",
@@ -117,47 +170,6 @@
           "date": "November 11, 2026"
         }
       ]
-    },
-    {
-      "title": "Laser Focus at the Top of the World",
-      "publication_date": "2026-11-23",
-      "display_date": "November 23, 2026",
-      "short_description": "A next-generation geodetic instrument developed by NASA, part of a network that helps measure satellites’ orbits and the planet’s shape, has debuted in Svalbard, Norway.",
-      "abstract": "A next-generation geodetic instrument developed by NASA, part of a network that helps measure satellites’ orbits and the planet’s shape, has debuted in Svalbard, Norway. On October 12, a faster, even more precise SLR system officially debuted at the Ny-Ålesund Geodetic Observatory in Svalbard, Norway, operated by the Norwegian Mapping Authority, a NASA partner. While the systems developed decades ago have been “workhorses” of the global laser tracking network, their age and the growing number of satellites have necessitated updates, said Stephen Merkowitz, project manager for NASA’s Space Geodesy Project. The location also allows the system to gather more data about polar-orbiting satellites, which include ICESat-2, GRACE-FO, and other Earth observation satellites. NASA is currently building two more next-generation SLR systems to replace legacy instruments at Goddard and the McDonald Geodetic Observatory in Texas.",
-      "media_type": "image",
-      "media_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/laser-focus-at-the-top-of-the-world/svalbardzm_oli2_20260730_th.jpg",
-      "video_url": "",
-      "image_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/laser-focus-at-the-top-of-the-world/svalbardzm_oli2_20260730_th.jpg",
-      "image_alt": "Laser Focus at the Top of the World",
-      "instruments": [
-        "Landsat 9 — OLI",
-        "Photograph"
-      ],
-      "image_source": "Landsat 9 • OLI · Photography",
-      "article_url": "https://science.nasa.gov/earth/earth-observatory/laser-focus-at-the-top-of-the-world/",
-      "source": "NASA Earth Observatory",
-      "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/laser-focus-at-the-top-of-the-world/svalbardzm_oli2_20260730_th.jpg?fit=clip&w=1024&h=683",
-      "media_items": []
-    },
-    {
-      "title": "The Stormy Southwest Pacific",
-      "publication_date": "2026-11-20",
-      "display_date": "November 20, 2026",
-      "short_description": "Tropical Cyclone Xavier launched the basin’s storm season with a bang.",
-      "abstract": "Tropical Cyclone Xavier launched the basin’s storm season with a bang. Even as the unusually quiet 2026 storm season winds down in the North Atlantic, seas have begun to stir on the other side of the world in the Southwest Pacific. Xavier was the basin’s second named storm of the season, following only Wati, a short-lived storm that emerged in October. Xavier’s formation east of the date line, near the northern Cook Islands, was unusual, but its easterly position aligns with research that indicates that storm activity in the region typically shifts northeast during El Niño years. According to news reports, Xavier damaged homes and caused power disruptions as it passed the northern Cook Islands. Storm activity in the Southwest Pacific basin typically peaks in February.",
-      "media_type": "image",
-      "media_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/the-stormy-southwest-pacific--/cyclonexavier_amo_20261116_th.jpg",
-      "video_url": "",
-      "image_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/the-stormy-southwest-pacific--/cyclonexavier_amo_20261116_th.jpg",
-      "image_alt": "pacific",
-      "instruments": [
-        "Aqua — MODIS"
-      ],
-      "image_source": "Aqua • MODIS",
-      "article_url": "https://science.nasa.gov/earth/earth-observatory/the-stormy-southwest-pacific/",
-      "source": "NASA Earth Observatory",
-      "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/the-stormy-southwest-pacific--/cyclonexavier_amo_20261116_th.jpg?fit=clip&w=1024&h=683",
-      "media_items": []
     }
   ]
 }
