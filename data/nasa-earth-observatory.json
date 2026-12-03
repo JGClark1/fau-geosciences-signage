@@ -1,9 +1,29 @@
 {
-  "generated_at": "2026-12-02T08:00:34+00:00",
+  "generated_at": "2026-12-03T12:38:19+00:00",
   "source_feed": "https://science.nasa.gov/feed/earth-observatory/image-of-the-day/",
   "source_archive": "https://science.nasa.gov/earth/earth-observatory/image-of-the-day/",
   "item_count": 7,
   "items": [
+    {
+      "title": "America’s First Homestead Claim",
+      "publication_date": "2026-12-03",
+      "display_date": "December 3, 2026",
+      "short_description": "The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.",
+      "abstract": "The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862. When viewed from above, one of the most distinctive features of the Great Plains region of the United States is the vast checkerboard pattern spread across large swaths of the landscape. But, ultimately, it was the Homestead Act of 1862, signed by President Abraham Lincoln, that helped turn the grid concept into a physical reality. Through that law, the U.S. government gave away more than 270 million acres of land—roughly 10% of the United States—via 1.6 million successful homestead claims, following the rectangular lot system. Historians credit the Homestead Act with having a profound impact on American landscapes and society, changing land ownership and migration patterns while helping turn the prairie into the breadbasket that it is today.",
+      "media_type": "image",
+      "media_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/america’s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg",
+      "video_url": "",
+      "image_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/america’s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg",
+      "image_alt": "America’s First Homestead Claim",
+      "instruments": [
+        "Landsat 9 — OLI"
+      ],
+      "image_source": "Landsat 9 • OLI",
+      "article_url": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
+      "source": "NASA Earth Observatory",
+      "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america’s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg?fit=clip&w=720&h=480",
+      "media_items": []
+    },
     {
       "title": "Shades of Autumn and Winter in Japan",
       "publication_date": "2026-12-02",
@@ -137,39 +157,6 @@
       "source": "NASA Earth Observatory",
       "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/georgia’s-pecan-belt/georgiapecans_oli_20261023_th.jpg?fit=clip&w=1024&h=683",
       "media_items": []
-    },
-    {
-      "title": "Eruption Extends Iwo Jima’s Beach",
-      "publication_date": "2026-11-24",
-      "display_date": "November 24, 2026",
-      "short_description": "A volcanic eruption just off the southeast shore of the Pacific island has reshaped the coast, but it’s unclear how long the new land will survive.",
-      "abstract": "A volcanic eruption just off the southeast shore of the Pacific island has reshaped the coast, but it’s unclear how long the new land will survive. A volcanic eruption in the shallows near Iwo Jima has extended the Japanese island’s famed black sand beaches, at least temporarily. In addition to the 2023 eruption off the southeast coast, Iwo Jima had an eruption off its west coast in August 2025, said Daniel Slayback, a scientist at NASA’s Goddard Space Flight Center. NISAR will be especially valuable for tracking the site, Garvin said, because it makes frequent, high-resolution interferometric observations through clouds and can show whether the new land erodes, subsides, or grows. NASA scientists will also analyze sub-meter-resolution imagery from commercial satellites through NASA’s Commercial Satellite Data Acquisition Program.",
-      "media_type": "comparison",
-      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/eruption-enlarges-iwo-jima’s-beach/iwojima_oli2_20261026.jpg?w=900&h=750&fit=clip",
-      "video_url": "",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/eruption-enlarges-iwo-jima’s-beach/iwojima_oli2_20261026.jpg?w=900&h=750&fit=clip",
-      "image_alt": "Iwo Jima",
-      "instruments": [
-        "Landsat 9 — OLI"
-      ],
-      "image_source": "Landsat 9 • OLI",
-      "article_url": "https://science.nasa.gov/earth/earth-observatory/eruption-extends-iwo-jimas-beach/",
-      "source": "NASA Earth Observatory",
-      "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/eruption-enlarges-iwo-jima’s-beach/iwojima_oli2_20261111_th.jpg?fit=clip&w=720&h=480",
-      "media_items": [
-        {
-          "role": "before",
-          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/eruption-enlarges-iwo-jima’s-beach/iwojima_oli2_20261026.jpg?w=900&h=750&fit=clip",
-          "label": "BEFORE",
-          "date": "October 26, 2026"
-        },
-        {
-          "role": "after",
-          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/eruption-enlarges-iwo-jima’s-beach/iwojima_oli2_20261111.jpg?w=900&h=750&fit=clip",
-          "label": "AFTER",
-          "date": "November 11, 2026"
-        }
-      ]
     }
   ]
 }
