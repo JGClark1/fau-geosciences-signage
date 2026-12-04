@@ -1,9 +1,29 @@
 {
-  "generated_at": "2026-12-03T12:38:19+00:00",
+  "generated_at": "2026-12-04T19:08:14+00:00",
   "source_feed": "https://science.nasa.gov/feed/earth-observatory/image-of-the-day/",
   "source_archive": "https://science.nasa.gov/earth/earth-observatory/image-of-the-day/",
   "item_count": 7,
   "items": [
+    {
+      "title": "Major Storm Soaks Southern California",
+      "publication_date": "2026-12-04",
+      "display_date": "December 4, 2026",
+      "short_description": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
+      "abstract": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions. A powerful storm lashed Southern California on December 1, 2026, with torrential rains, high winds, and thunderstorms. The storm affected coastal areas from Santa Barbara south through Los Angeles and San Diego to northern Baja California, and effects extended inland to mountain and desert regions. The animation is derived from NASA’s GEOS (Goddard Earth Observing System), which uses satellite data and models of physical processes to approximate what is happening in the atmosphere. On the heels of the atmospheric river, the jet stream dipped south and steered a low-pressure system that was developing over the Pacific toward Southern California. The system then moved over the desert Southwest, bringing rain and flooding to southern Nevada and Arizona.",
+      "media_type": "video",
+      "media_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202.mp4",
+      "video_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202.mp4",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202_th.jpg?w=1440&h=960&fit=clip",
+      "image_alt": "Major Storm Soaks Southern California",
+      "instruments": [
+        "Model"
+      ],
+      "image_source": "Model",
+      "article_url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+      "source": "NASA Earth Observatory",
+      "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202_th.jpg?fit=clip&w=1024&h=683",
+      "media_items": []
+    },
     {
       "title": "America’s First Homestead Claim",
       "publication_date": "2026-12-03",
@@ -11,9 +31,9 @@
       "short_description": "The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.",
       "abstract": "The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862. When viewed from above, one of the most distinctive features of the Great Plains region of the United States is the vast checkerboard pattern spread across large swaths of the landscape. But, ultimately, it was the Homestead Act of 1862, signed by President Abraham Lincoln, that helped turn the grid concept into a physical reality. Through that law, the U.S. government gave away more than 270 million acres of land—roughly 10% of the United States—via 1.6 million successful homestead claims, following the rectangular lot system. Historians credit the Homestead Act with having a profound impact on American landscapes and society, changing land ownership and migration patterns while helping turn the prairie into the breadbasket that it is today.",
       "media_type": "image",
-      "media_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/america’s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg",
+      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america’s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg?w=1024",
       "video_url": "",
-      "image_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/america’s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america’s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg?w=1024",
       "image_alt": "America’s First Homestead Claim",
       "instruments": [
         "Landsat 9 — OLI"
@@ -31,9 +51,9 @@
       "short_description": "Early-season snowfall topped mountains whose slopes were still tinged with fall color.",
       "abstract": "Early-season snowfall topped mountains whose slopes were still tinged with fall color. A wintry blast brought a round of early-season snowfall to mountainous regions, while lower-elevation forests still displayed colorful fall foliage. On November 19, a cold air mass laden with moisture from the Sea of Japan began pushing over the Japanese archipelago from the northwest, according to news reports. Snowfall was even more widespread in northern and central regions of the country, where accumulations of up to 44 centimeters (17 inches) were reported. Signs of autumn remained in the hills, however, and the Minami Alps featured brilliant fall foliage sought out during the season of momijigari, or “red leaf hunting.” In Japan, fall color appears first in northern regions and higher elevations and then advances southward and downslope.",
       "media_type": "image",
-      "media_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123_th.jpg",
+      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123_th.jpg?w=1440&h=960&fit=clip",
       "video_url": "",
-      "image_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123_th.jpg",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123_th.jpg?w=1440&h=960&fit=clip",
       "image_alt": "Shades of Autumn and Winter in Japan",
       "instruments": [
         "Landsat 9 — OLI"
@@ -84,9 +104,9 @@
       "short_description": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
       "abstract": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow. With the Sun only two degrees above the horizon, the astronaut captured the first stage of alpenglow, an optical phenomenon that caused the upper peaks of the central Himalaya to take on a golden glow even as the surrounding valleys darkened. In this rugged stretch of the range, some peaks rise 3,000 to 6,000 meters (10,000 to 20,000 feet) above nearby valley floors. Though alpenglow also occurs on snow-free mountains, the snow accentuates the effect by reflecting more visible light than bare rock or vegetation would. According to the American Meteorological Society, alpenglow is less common at sunrise than sunset, with evening displays favoring oranges and reds and morning displays featuring more pinks and purples.",
       "media_type": "image",
-      "media_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/alpenglow-bathes-himalayan-peaks-in-gold/ISS075-E-267074_th.jpg",
+      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/alpenglow-bathes-himalayan-peaks-in-gold/ISS075-E-267074_th.jpg?w=1440&h=960&fit=clip",
       "video_url": "",
-      "image_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/alpenglow-bathes-himalayan-peaks-in-gold/ISS075-E-267074_th.jpg",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/alpenglow-bathes-himalayan-peaks-in-gold/ISS075-E-267074_th.jpg?w=1440&h=960&fit=clip",
       "image_alt": "Alpenglow Bathes Himalayas in Gold",
       "instruments": [
         "ISS",
@@ -105,9 +125,9 @@
       "short_description": "A cloud layer encircled the flanks of the volcano on the Kamchatka Peninsula but left its restless summit caldera in view.",
       "abstract": "A cloud layer encircled the flanks of the volcano on the Kamchatka Peninsula but left its restless summit caldera in view. When the OLI (Operational Land Imager) on Landsat 9 captured this image on November 8, 2026, clouds encroached on the snowy mountain on Russia’s Kamchatka Peninsula. But they hovered beneath the volcano’s 3,283-meter (10,771-foot) peak, leaving a clear opening over its caldera and northern upper slopes. The upper reaches of Shivelyuch feature a caldera 9 kilometers (5.6 miles) wide that is open to the south. In November 2026, effusive eruptions of lava and explosive activity at Shivelyuch had been ongoing for months, according to reports from the Kamchatka Volcanic Eruption Response Team (KVERT). Explosions from Shivelyuch periodically send ash several kilometers up into the atmosphere, where it can travel great distances and pose risks to aircraft.",
       "media_type": "image",
-      "media_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/shivelyuch-socked-in/shivelyuchcloud_oli2_20261108_th.jpg",
+      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shivelyuch-socked-in/shivelyuchcloud_oli2_20261108_th.jpg?w=1440&h=960&fit=clip",
       "video_url": "",
-      "image_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/shivelyuch-socked-in/shivelyuchcloud_oli2_20261108_th.jpg",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shivelyuch-socked-in/shivelyuchcloud_oli2_20261108_th.jpg?w=1440&h=960&fit=clip",
       "image_alt": "shivelyuch",
       "instruments": [
         "Landsat 9 — OLI"
@@ -125,9 +145,9 @@
       "short_description": "New Zealanders have long envisioned the island as a predator-free zone for native birds, but swimming stoats have shown a resolve of their own.",
       "abstract": "New Zealanders have long envisioned the island as a predator-free zone for native birds, but swimming stoats have shown a resolve of their own. Conservationist Thomas Henry Potts proposed in 1872 that the island could be a place where “wingless species, and birds of feeble powers of flight, might there find a refuge for some of their representatives.” So began an early systematic effort to protect kiwi, kākāpō, and other native birds on Resolution Island, the largest of the approximately 90 islands in Fiordland National Park. In what some have called a “ landmark effort,” Henry spent years transporting more than 700 birds, mostly kiwi and kākāpō, by rowboat to Resolution and other would-be island sanctuaries nearby. It turns out the island is within swimming distance for animals such as stoats.",
       "media_type": "image",
-      "media_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/seeking-refuge-on-resolution-island/nzresolution_oli2_20251212_th.jpg",
+      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/seeking-refuge-on-resolution-island/nzresolution_oli2_20251212_th.jpg?w=720&h=480&fit=clip",
       "video_url": "",
-      "image_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/seeking-refuge-on-resolution-island/nzresolution_oli2_20251212_th.jpg",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/seeking-refuge-on-resolution-island/nzresolution_oli2_20251212_th.jpg?w=720&h=480&fit=clip",
       "image_alt": "resolution island",
       "instruments": [
         "Landsat 9 — OLI"
@@ -136,26 +156,6 @@
       "article_url": "https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/",
       "source": "NASA Earth Observatory",
       "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/seeking-refuge-on-resolution-island/nzresolution_oli2_20251212_th.jpg?fit=clip&w=720&h=480",
-      "media_items": []
-    },
-    {
-      "title": "Georgia’s Pecan Belt",
-      "publication_date": "2026-11-25",
-      "display_date": "November 25, 2026",
-      "short_description": "Since an early-1900s planting boom, orchards along the Flint River in southwest Georgia have become a center of U.S. pecan production.",
-      "abstract": "Since an early-1900s planting boom, orchards along the Flint River in southwest Georgia have become a center of U.S. pecan production. Many U.S.-grown pecans come from orchards in Georgia, the state that has historically led the nation in production. The 2025 map shows pecan groves clustered along the Flint River within the Coastal Plain. In the late 1800s, Georgia had less than 100 acres (40 hectares) of pecan orchards. Then, in the early 1900s, southwest Georgia’s Dougherty and Mitchell counties underwent a pecan boom when thousands of acres were planted and sold to investors. By the end of the 1950s, Georgia led the nation in pecan production, producing over 17 million pounds, according to 1959 agricultural census numbers. Georgia faced challenges after Hurricane Michael damaged orchards in October 2018, and Hurricane Helene dealt another blow when it swept inland in September 2024.",
-      "media_type": "image",
-      "media_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/georgia’s-pecan-belt/georgiapecans_oli_20261023_th.jpg",
-      "video_url": "",
-      "image_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/georgia’s-pecan-belt/georgiapecans_oli_20261023_th.jpg",
-      "image_alt": "Georgia’s Pecan Belt",
-      "instruments": [
-        "Landsat 8 — OLI"
-      ],
-      "image_source": "Landsat 8 • OLI",
-      "article_url": "https://science.nasa.gov/earth/earth-observatory/georgias-pecan-belt/",
-      "source": "NASA Earth Observatory",
-      "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/georgia’s-pecan-belt/georgiapecans_oli_20261023_th.jpg?fit=clip&w=1024&h=683",
       "media_items": []
     }
   ]
