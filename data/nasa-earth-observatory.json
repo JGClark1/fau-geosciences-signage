@@ -1,9 +1,27 @@
 {
-  "generated_at": "2026-12-06T18:44:39+00:00",
+  "generated_at": "2026-12-07T23:50:46+00:00",
   "source_feed": "https://science.nasa.gov/feed/earth-observatory/image-of-the-day/",
   "source_archive": "https://science.nasa.gov/earth/earth-observatory/image-of-the-day/",
   "item_count": 7,
   "items": [
+    {
+      "title": "A Greener Anatahan",
+      "publication_date": "2026-12-07",
+      "display_date": "December 7, 2026",
+      "short_description": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
+      "abstract": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again. In May 2003, an astronaut on the International Space Station photographed brown ash pouring from Anatahan, a remote volcano in the Northern Mariana Islands, during its first documented eruption in historical times. Anatahan lies in the western Pacific Ocean, about 120 kilometers (75 miles) north of Saipan, the capital and most populous island of the Commonwealth of the Northern Mariana Islands. It sits near the middle of the Mariana Arc, a chain of islands and seamounts roughly 1,400 kilometers (900 miles) long in one of the most volcanically active places on Earth. Yet no one had recorded an eruption there until May 10, 2003, when the volcano roared to life. A nearby sister volcano, NE Anatahan, lies entirely underwater.",
+      "media_type": "image",
+      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940_th.jpg?w=1024",
+      "video_url": "",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940_th.jpg?w=1024",
+      "image_alt": "A Greener Anatahan",
+      "instruments": [],
+      "image_source": "NASA Earth observation",
+      "article_url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
+      "source": "NASA Earth Observatory",
+      "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940_th.jpg?fit=clip&w=720&h=480",
+      "media_items": []
+    },
     {
       "title": "Major Storm Soaks Southern California",
       "publication_date": "2026-12-04",
@@ -31,9 +49,9 @@
       "short_description": "The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.",
       "abstract": "The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862. When viewed from above, one of the most distinctive features of the Great Plains region of the United States is the vast checkerboard pattern spread across large swaths of the landscape. But, ultimately, it was the Homestead Act of 1862, signed by President Abraham Lincoln, that helped turn the grid concept into a physical reality. Through that law, the U.S. government gave away more than 270 million acres of land—roughly 10% of the United States—via 1.6 million successful homestead claims, following the rectangular lot system. Historians credit the Homestead Act with having a profound impact on American landscapes and society, changing land ownership and migration patterns while helping turn the prairie into the breadbasket that it is today.",
       "media_type": "image",
-      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america’s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg?w=1024",
+      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america’s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg?w=720&h=480&fit=clip",
       "video_url": "",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america’s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg?w=1024",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america’s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg?w=720&h=480&fit=clip",
       "image_alt": "America’s First Homestead Claim",
       "instruments": [
         "Landsat 9 — OLI"
@@ -136,26 +154,6 @@
       "article_url": "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/",
       "source": "NASA Earth Observatory",
       "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shivelyuch-socked-in/shivelyuchcloud_oli2_20261108_th.jpg?fit=clip&w=1024&h=683",
-      "media_items": []
-    },
-    {
-      "title": "Seeking Refuge on Resolution Island",
-      "publication_date": "2026-11-26",
-      "display_date": "November 26, 2026",
-      "short_description": "New Zealanders have long envisioned the island as a predator-free zone for native birds, but swimming stoats have shown a resolve of their own.",
-      "abstract": "New Zealanders have long envisioned the island as a predator-free zone for native birds, but swimming stoats have shown a resolve of their own. Conservationist Thomas Henry Potts proposed in 1872 that the island could be a place where “wingless species, and birds of feeble powers of flight, might there find a refuge for some of their representatives.” So began an early systematic effort to protect kiwi, kākāpō, and other native birds on Resolution Island, the largest of the approximately 90 islands in Fiordland National Park. In what some have called a “ landmark effort,” Henry spent years transporting more than 700 birds, mostly kiwi and kākāpō, by rowboat to Resolution and other would-be island sanctuaries nearby. It turns out the island is within swimming distance for animals such as stoats.",
-      "media_type": "image",
-      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/seeking-refuge-on-resolution-island/nzresolution_oli2_20251212_th.jpg?w=720&h=480&fit=clip",
-      "video_url": "",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/seeking-refuge-on-resolution-island/nzresolution_oli2_20251212_th.jpg?w=720&h=480&fit=clip",
-      "image_alt": "resolution island",
-      "instruments": [
-        "Landsat 9 — OLI"
-      ],
-      "image_source": "Landsat 9 • OLI",
-      "article_url": "https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/",
-      "source": "NASA Earth Observatory",
-      "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/seeking-refuge-on-resolution-island/nzresolution_oli2_20251212_th.jpg?fit=clip&w=720&h=480",
       "media_items": []
     }
   ]
