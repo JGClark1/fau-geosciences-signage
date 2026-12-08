@@ -1,9 +1,30 @@
 {
-  "generated_at": "2026-12-07T23:50:46+00:00",
+  "generated_at": "2026-12-08T21:57:18+00:00",
   "source_feed": "https://science.nasa.gov/feed/earth-observatory/image-of-the-day/",
   "source_archive": "https://science.nasa.gov/earth/earth-observatory/image-of-the-day/",
   "item_count": 7,
   "items": [
+    {
+      "title": "Flooding Along the Saint Johns River",
+      "publication_date": "2026-12-08",
+      "display_date": "December 8, 2026",
+      "short_description": "Two rounds of extreme November rain pushed Florida’s slow-draining river to record heights.",
+      "abstract": "Two rounds of extreme November rain pushed Florida’s slow-draining river to record heights. A week after two bouts of extreme rain hit Florida in November 2026, parts of the Saint Johns River were still rising. Two rounds of extreme rain soaked parts of Florida in November, first at the start of the month with slow-moving storms, followed by another round of storms that stalled along the coast beginning on November 17. Much of that rain fell over the Saint Johns River’s headwaters in east-central Florida. The river near Cocoa crested at 18.77 feet on November 21, according to National Weather Service (NWS) gauge height data. After one week into December, the Saint Johns River was still in major flood stage at all five NWS gauges between Cocoa and Astor.",
+      "media_type": "image",
+      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/flooding-along-the-saint-johns-river/floridaflood_vir_20251122_th.jpg?w=1024",
+      "video_url": "",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/flooding-along-the-saint-johns-river/floridaflood_vir_20251122_th.jpg?w=1024",
+      "image_alt": "Flooding Along the Saint Johns River",
+      "instruments": [
+        "NOAA — 20 — VIIRS",
+        "NOAA — 21 — VIIRS"
+      ],
+      "image_source": "NOAA • 20 • VIIRS · NOAA • 21 • VIIRS",
+      "article_url": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/",
+      "source": "NASA Earth Observatory",
+      "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/flooding-along-the-saint-johns-river/floridaflood_vir_20251122_th.jpg?fit=clip&w=720&h=480",
+      "media_items": []
+    },
     {
       "title": "A Greener Anatahan",
       "publication_date": "2026-12-07",
@@ -134,26 +155,6 @@
       "article_url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
       "source": "NASA Earth Observatory",
       "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/alpenglow-bathes-himalayan-peaks-in-gold/ISS075-E-267074_th.jpg?fit=clip&w=1024&h=683",
-      "media_items": []
-    },
-    {
-      "title": "Shivelyuch Socked In",
-      "publication_date": "2026-11-27",
-      "display_date": "November 27, 2026",
-      "short_description": "A cloud layer encircled the flanks of the volcano on the Kamchatka Peninsula but left its restless summit caldera in view.",
-      "abstract": "A cloud layer encircled the flanks of the volcano on the Kamchatka Peninsula but left its restless summit caldera in view. When the OLI (Operational Land Imager) on Landsat 9 captured this image on November 8, 2026, clouds encroached on the snowy mountain on Russia’s Kamchatka Peninsula. But they hovered beneath the volcano’s 3,283-meter (10,771-foot) peak, leaving a clear opening over its caldera and northern upper slopes. The upper reaches of Shivelyuch feature a caldera 9 kilometers (5.6 miles) wide that is open to the south. In November 2026, effusive eruptions of lava and explosive activity at Shivelyuch had been ongoing for months, according to reports from the Kamchatka Volcanic Eruption Response Team (KVERT). Explosions from Shivelyuch periodically send ash several kilometers up into the atmosphere, where it can travel great distances and pose risks to aircraft.",
-      "media_type": "image",
-      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shivelyuch-socked-in/shivelyuchcloud_oli2_20261108_th.jpg?w=1440&h=960&fit=clip",
-      "video_url": "",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shivelyuch-socked-in/shivelyuchcloud_oli2_20261108_th.jpg?w=1440&h=960&fit=clip",
-      "image_alt": "shivelyuch",
-      "instruments": [
-        "Landsat 9 — OLI"
-      ],
-      "image_source": "Landsat 9 • OLI",
-      "article_url": "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/",
-      "source": "NASA Earth Observatory",
-      "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shivelyuch-socked-in/shivelyuchcloud_oli2_20261108_th.jpg?fit=clip&w=1024&h=683",
       "media_items": []
     }
   ]
