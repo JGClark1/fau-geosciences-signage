@@ -1,9 +1,33 @@
 {
-  "generated_at": "2026-12-08T21:57:18+00:00",
+  "generated_at": "2026-12-10T00:55:09+00:00",
   "source_feed": "https://science.nasa.gov/feed/earth-observatory/image-of-the-day/",
   "source_archive": "https://science.nasa.gov/earth/earth-observatory/image-of-the-day/",
   "item_count": 7,
   "items": [
+    {
+      "title": "Hunting for Hidden Fires in the Amazon",
+      "publication_date": "2026-12-09",
+      "display_date": "December 9, 2026",
+      "short_description": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.",
+      "abstract": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot. As unusually severe fires charred rainforests in Brazil’s Santarém region in western Pará during the 2026 dry season, NASA scientists supplemented key fire-monitoring systems by searching for hidden fires. By scrutinizing satellite data, they located tens of thousands of “candidate” fires that are smaller, cooler, and harder to identify than those reported by automated detection systems. Shi Jun Wee, a doctoral candidate at the University of Maryland, is focusing on a similar technique to locate additional fires detected by sensors on Landsat and Sentinel-2, using a combined dataset known as HLS (Harmonized Landsat Sentinel-2). The scientists emphasized that the raw number of fire hotspots detected is not the only important metric to track.",
+      "media_type": "image",
+      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandidatefiresviirsonly_virs_20261023_th.jpg?w=1440&h=960&fit=clip",
+      "video_url": "",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandidatefiresviirsonly_virs_20261023_th.jpg?w=1440&h=960&fit=clip",
+      "image_alt": "Hunting for Hidden Fires in the Amazon",
+      "instruments": [
+        "JPSS — 1 — VIIRS",
+        "Landsat 8 — OLI",
+        "Landsat 9 — OLI",
+        "NOAA — 21 — VIIRS",
+        "Suomi NPP — VIIRS"
+      ],
+      "image_source": "JPSS • 1 • VIIRS · Landsat 8 • OLI · Landsat 9 • OLI · NOAA • 21 • VIIRS · Suomi NPP • VIIRS",
+      "article_url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+      "source": "NASA Earth Observatory",
+      "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandidatefiresviirsonly_virs_20261023_th.jpg?fit=clip&w=1024&h=683",
+      "media_items": []
+    },
     {
       "title": "Flooding Along the Saint Johns River",
       "publication_date": "2026-12-08",
@@ -11,9 +35,9 @@
       "short_description": "Two rounds of extreme November rain pushed Florida’s slow-draining river to record heights.",
       "abstract": "Two rounds of extreme November rain pushed Florida’s slow-draining river to record heights. A week after two bouts of extreme rain hit Florida in November 2026, parts of the Saint Johns River were still rising. Two rounds of extreme rain soaked parts of Florida in November, first at the start of the month with slow-moving storms, followed by another round of storms that stalled along the coast beginning on November 17. Much of that rain fell over the Saint Johns River’s headwaters in east-central Florida. The river near Cocoa crested at 18.77 feet on November 21, according to National Weather Service (NWS) gauge height data. After one week into December, the Saint Johns River was still in major flood stage at all five NWS gauges between Cocoa and Astor.",
       "media_type": "image",
-      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/flooding-along-the-saint-johns-river/floridaflood_vir_20251122_th.jpg?w=1024",
+      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/flooding-along-the-saint-johns-river/floridaflood_vir_20251122_th.jpg?w=720&h=480&fit=clip",
       "video_url": "",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/flooding-along-the-saint-johns-river/floridaflood_vir_20251122_th.jpg?w=1024",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/flooding-along-the-saint-johns-river/floridaflood_vir_20251122_th.jpg?w=720&h=480&fit=clip",
       "image_alt": "Flooding Along the Saint Johns River",
       "instruments": [
         "NOAA — 20 — VIIRS",
@@ -32,9 +56,9 @@
       "short_description": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
       "abstract": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again. In May 2003, an astronaut on the International Space Station photographed brown ash pouring from Anatahan, a remote volcano in the Northern Mariana Islands, during its first documented eruption in historical times. Anatahan lies in the western Pacific Ocean, about 120 kilometers (75 miles) north of Saipan, the capital and most populous island of the Commonwealth of the Northern Mariana Islands. It sits near the middle of the Mariana Arc, a chain of islands and seamounts roughly 1,400 kilometers (900 miles) long in one of the most volcanically active places on Earth. Yet no one had recorded an eruption there until May 10, 2003, when the volcano roared to life. A nearby sister volcano, NE Anatahan, lies entirely underwater.",
       "media_type": "image",
-      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940_th.jpg?w=1024",
+      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940_th.jpg?w=720&h=480&fit=clip",
       "video_url": "",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940_th.jpg?w=1024",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940_th.jpg?w=720&h=480&fit=clip",
       "image_alt": "A Greener Anatahan",
       "instruments": [],
       "image_source": "NASA Earth observation",
@@ -135,27 +159,6 @@
           "date": "November 28, 2026"
         }
       ]
-    },
-    {
-      "title": "Alpenglow Bathes Himalayas in Gold",
-      "publication_date": "2026-11-30",
-      "display_date": "November 30, 2026",
-      "short_description": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
-      "abstract": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow. With the Sun only two degrees above the horizon, the astronaut captured the first stage of alpenglow, an optical phenomenon that caused the upper peaks of the central Himalaya to take on a golden glow even as the surrounding valleys darkened. In this rugged stretch of the range, some peaks rise 3,000 to 6,000 meters (10,000 to 20,000 feet) above nearby valley floors. Though alpenglow also occurs on snow-free mountains, the snow accentuates the effect by reflecting more visible light than bare rock or vegetation would. According to the American Meteorological Society, alpenglow is less common at sunrise than sunset, with evening displays favoring oranges and reds and morning displays featuring more pinks and purples.",
-      "media_type": "image",
-      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/alpenglow-bathes-himalayan-peaks-in-gold/ISS075-E-267074_th.jpg?w=1440&h=960&fit=clip",
-      "video_url": "",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/alpenglow-bathes-himalayan-peaks-in-gold/ISS075-E-267074_th.jpg?w=1440&h=960&fit=clip",
-      "image_alt": "Alpenglow Bathes Himalayas in Gold",
-      "instruments": [
-        "ISS",
-        "Photograph"
-      ],
-      "image_source": "ISS · Photography",
-      "article_url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
-      "source": "NASA Earth Observatory",
-      "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/alpenglow-bathes-himalayan-peaks-in-gold/ISS075-E-267074_th.jpg?fit=clip&w=1024&h=683",
-      "media_items": []
     }
   ]
 }
