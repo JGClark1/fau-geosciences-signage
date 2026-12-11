@@ -1,9 +1,31 @@
 {
-  "generated_at": "2026-12-10T00:55:09+00:00",
+  "generated_at": "2026-12-11T03:32:46+00:00",
   "source_feed": "https://science.nasa.gov/feed/earth-observatory/image-of-the-day/",
   "source_archive": "https://science.nasa.gov/earth/earth-observatory/image-of-the-day/",
   "item_count": 7,
   "items": [
+    {
+      "title": "A Wet Turnaround for the Four Corners",
+      "publication_date": "2026-12-10",
+      "display_date": "December 10, 2026",
+      "short_description": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
+      "abstract": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest. Virtually all of the Four Corners region was either abnormally dry or in drought in early September 2026, according to data from the U.S. Drought Monitor and NASA. “What we’re seeing depicted in these maps is the model’s estimate of how much of all that September, October, and November rain filtered down below 2 meters,” explained Benjamin Zaitchik, a hydrologist at Johns Hopkins University and one of the scientists who helped develop the techniques for assimilating GRACE data. Because the current modeling system operates at a relatively coarse resolution, with grid cells roughly 14 kilometers by 11 kilometers, it is better at capturing large-scale changes than small, localized ones, added Augusto Getirana, another Goddard scientist who helped develop GRACE data assimilation techniques for drought monitoring.",
+      "media_type": "image",
+      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/drought-and-then-deluge-for-the-four-corners/fourcorner_grc_20261207_th.jpg?w=1440&h=960&fit=clip",
+      "video_url": "",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/drought-and-then-deluge-for-the-four-corners/fourcorner_grc_20261207_th.jpg?w=1440&h=960&fit=clip",
+      "image_alt": "A Wet Turnaround for the Four Corners",
+      "instruments": [
+        "GRACE",
+        "GRACE — FO",
+        "Model"
+      ],
+      "image_source": "GRACE · GRACE • FO · Model",
+      "article_url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
+      "source": "NASA Earth Observatory",
+      "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/drought-and-then-deluge-for-the-four-corners/fourcorner_grc_20261207_th.jpg?fit=clip&w=1024&h=683",
+      "media_items": []
+    },
     {
       "title": "Hunting for Hidden Fires in the Amazon",
       "publication_date": "2026-12-09",
@@ -126,39 +148,6 @@
       "source": "NASA Earth Observatory",
       "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123_th.jpg?fit=clip&w=1024&h=683",
       "media_items": []
-    },
-    {
-      "title": "Nor’easter Churns Atlantic Waters",
-      "publication_date": "2026-12-01",
-      "display_date": "December 1, 2026",
-      "short_description": "Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.",
-      "abstract": "Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm. After the clouds cleared, the MODIS (Moderate Resolution Imaging Spectroradiometer) on NASA’s Terra satellite captured the image on the right, showing the coast of North Carolina, Virginia, and Maryland on November 28. The left image shows the same area on November 18, before the storm, during calmer conditions. Rivers swollen by heavy rain may also be carrying sediment and dissolved organic matter downstream and into coastal waters, adding to the discoloration. In coastal North Carolina, preliminary reports from the National Weather Service show winds reached 62 miles (100 kilometers) per hour at the Cape Hatteras Lighthouse on November 26.",
-      "media_type": "comparison",
-      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/nor’easter-churns-atlantic-waters/stormsediment_tmo_20261118.jpg?w=1440&h=1199&fit=clip",
-      "video_url": "",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/nor’easter-churns-atlantic-waters/stormsediment_tmo_20261118.jpg?w=1440&h=1199&fit=clip",
-      "image_alt": "Nor’easter Churns Atlantic Waters",
-      "instruments": [
-        "Terra — MODIS"
-      ],
-      "image_source": "Terra • MODIS",
-      "article_url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
-      "source": "NASA Earth Observatory",
-      "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/nor’easter-churns-atlantic-waters/stormsediment_tmo_20261128_th.jpg?fit=clip&w=1024&h=683",
-      "media_items": [
-        {
-          "role": "before",
-          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/nor’easter-churns-atlantic-waters/stormsediment_tmo_20261118.jpg?w=1440&h=1199&fit=clip",
-          "label": "BEFORE",
-          "date": "November 18, 2026"
-        },
-        {
-          "role": "after",
-          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/nor’easter-churns-atlantic-waters/stormsediment_tmo_20261128.jpg?w=1440&h=1199&fit=clip",
-          "label": "AFTER",
-          "date": "November 28, 2026"
-        }
-      ]
     }
   ]
 }
