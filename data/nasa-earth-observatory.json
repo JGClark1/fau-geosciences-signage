@@ -1,9 +1,29 @@
 {
-  "generated_at": "2026-12-11T03:32:46+00:00",
+  "generated_at": "2026-12-12T03:24:42+00:00",
   "source_feed": "https://science.nasa.gov/feed/earth-observatory/image-of-the-day/",
   "source_archive": "https://science.nasa.gov/earth/earth-observatory/image-of-the-day/",
   "item_count": 7,
   "items": [
+    {
+      "title": "Twin Cyclones, Opposite Spin",
+      "publication_date": "2026-12-11",
+      "display_date": "December 11, 2026",
+      "short_description": "Separated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images.",
+      "abstract": "Separated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images. In December 2026, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the imaginary line, spun clockwise. For example, in May 2022, cyclones Karim and Asani simultaneously spun on opposite sides of the equator. According to an advisory from the India Meteorological Department, Kaani, moving west-northwest, could strengthen as Bertrand moves southwest and the distance between the storms increases. Kaani, however, in the North Indian Ocean basin, is expected to cross the Maldives on December 11. Both ocean basins typically see tropical cyclone activity this time of year, with most storms in the South-West Indian Ocean occurring from mid-November through April.",
+      "media_type": "image",
+      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/twin-cyclones,-opposite-spin/twincyclones_vir_20261210_th.jpg?w=1024",
+      "video_url": "",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/twin-cyclones,-opposite-spin/twincyclones_vir_20261210_th.jpg?w=1024",
+      "image_alt": "Twin Cyclones Opposite Spin",
+      "instruments": [
+        "NOAA — 20 — VIIRS"
+      ],
+      "image_source": "NOAA • 20 • VIIRS",
+      "article_url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
+      "source": "NASA Earth Observatory",
+      "archive_thumbnail_url": "https://science.nasa.gov/earth/earth-observatory/image-of-the-day/-opposite-spin/twincyclones_vir_20261210_th.jpg?fit=clip&w=720&h=480",
+      "media_items": []
+    },
     {
       "title": "A Wet Turnaround for the Four Corners",
       "publication_date": "2026-12-10",
@@ -127,26 +147,6 @@
       "article_url": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
       "source": "NASA Earth Observatory",
       "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america’s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg?fit=clip&w=720&h=480",
-      "media_items": []
-    },
-    {
-      "title": "Shades of Autumn and Winter in Japan",
-      "publication_date": "2026-12-02",
-      "display_date": "December 2, 2026",
-      "short_description": "Early-season snowfall topped mountains whose slopes were still tinged with fall color.",
-      "abstract": "Early-season snowfall topped mountains whose slopes were still tinged with fall color. A wintry blast brought a round of early-season snowfall to mountainous regions, while lower-elevation forests still displayed colorful fall foliage. On November 19, a cold air mass laden with moisture from the Sea of Japan began pushing over the Japanese archipelago from the northwest, according to news reports. Snowfall was even more widespread in northern and central regions of the country, where accumulations of up to 44 centimeters (17 inches) were reported. Signs of autumn remained in the hills, however, and the Minami Alps featured brilliant fall foliage sought out during the season of momijigari, or “red leaf hunting.” In Japan, fall color appears first in northern regions and higher elevations and then advances southward and downslope.",
-      "media_type": "image",
-      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123_th.jpg?w=1440&h=960&fit=clip",
-      "video_url": "",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123_th.jpg?w=1440&h=960&fit=clip",
-      "image_alt": "Shades of Autumn and Winter in Japan",
-      "instruments": [
-        "Landsat 9 — OLI"
-      ],
-      "image_source": "Landsat 9 • OLI",
-      "article_url": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
-      "source": "NASA Earth Observatory",
-      "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123_th.jpg?fit=clip&w=1024&h=683",
       "media_items": []
     }
   ]
