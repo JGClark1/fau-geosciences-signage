@@ -1,9 +1,50 @@
 {
-  "generated_at": "2026-12-14T01:57:15+00:00",
+  "generated_at": "2026-12-15T07:41:57+00:00",
   "source_feed": "https://science.nasa.gov/feed/earth-observatory/image-of-the-day/",
   "source_archive": "https://science.nasa.gov/earth/earth-observatory/image-of-the-day/",
   "item_count": 7,
   "items": [
+    {
+      "title": "Many Shades of Lake Magadi",
+      "publication_date": "2026-12-15",
+      "display_date": "December 15, 2026",
+      "short_description": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
+      "abstract": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds. Nestled within faults in the Great Rift Valley, Lake Magadi in Kenya puts on colorful displays that can seem more like the stuff of holiday decor than products of the natural world. Lake Magadi shows some of its many colors in these images, captured in November and December 2026 with the OLI (Operational Land Imager) on Landsat 8 and Landsat 9, respectively. Sustained in part by mineral-rich geothermal springs, trona has been harvested here for over 100 years and is now collected using dredging barges and piped to a processing plant on the lake’s eastern edge. Described by some scientists as “ the hottest fish on Earth,” it thrives in the water of Magadi’s highly alkaline hot springs, with temperatures exceeding 40 degrees Celsius (104 degrees Fahrenheit).",
+      "media_type": "image",
+      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagadi_oli2_20261213_th.jpg?w=1440&h=960&fit=clip",
+      "video_url": "",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagadi_oli2_20261213_th.jpg?w=1440&h=960&fit=clip",
+      "image_alt": "lake magadi",
+      "instruments": [
+        "Landsat 8 — OLI",
+        "Landsat 9 — OLI"
+      ],
+      "image_source": "Landsat 8 • OLI · Landsat 9 • OLI",
+      "article_url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+      "source": "NASA Earth Observatory",
+      "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagadi_oli2_20261213_th.jpg?fit=clip&w=1024&h=683",
+      "media_items": []
+    },
+    {
+      "title": "Record Heat in California’s Coastal Waters",
+      "publication_date": "2026-12-14",
+      "display_date": "December 14, 2026",
+      "short_description": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
+      "abstract": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs. Since December 2025, scientists have been monitoring a marine heat wave —defined as a period of five or more days when sea surface temperatures are warmer than 90% of previous observations for the time of year— off Southern California’s coast. Analysis of satellite observations and data collected at monitoring stations along the California coast illustrates the scale and intensity of the marine heat throughout 2026. El Niño conditions can also suppress upwelling of the cool, nutrient-rich waters that form the foundation of the region’s fisheries, and higher bottom temperatures affect many fish, shellfish, and squid species. As of early December, NOAA forecasts indicate the marine heat wave off the California coast is highly likely to extend through early 2027.",
+      "media_type": "image",
+      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california\\u2019s-coastal-waters/marineheatwave_mur_20261209_th.jpg?w=1440&h=960&fit=clip",
+      "video_url": "",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california\\u2019s-coastal-waters/marineheatwave_mur_20261209_th.jpg?w=1440&h=960&fit=clip",
+      "image_alt": "Record Heat in California’s Coastal Waters",
+      "instruments": [
+        "Model"
+      ],
+      "image_source": "Model",
+      "article_url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+      "source": "NASA Earth Observatory",
+      "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california’s-coastal-waters/marineheatwave_mur_20261209_th.jpg?fit=clip&w=1024&h=683",
+      "media_items": []
+    },
     {
       "title": "Twin Cyclones, Opposite Spin",
       "publication_date": "2026-12-11",
@@ -107,46 +148,6 @@
       "article_url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
       "source": "NASA Earth Observatory",
       "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940_th.jpg?fit=clip&w=720&h=480",
-      "media_items": []
-    },
-    {
-      "title": "Major Storm Soaks Southern California",
-      "publication_date": "2026-12-04",
-      "display_date": "December 4, 2026",
-      "short_description": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
-      "abstract": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions. A powerful storm lashed Southern California on December 1, 2026, with torrential rains, high winds, and thunderstorms. The storm affected coastal areas from Santa Barbara south through Los Angeles and San Diego to northern Baja California, and effects extended inland to mountain and desert regions. The animation is derived from NASA’s GEOS (Goddard Earth Observing System), which uses satellite data and models of physical processes to approximate what is happening in the atmosphere. On the heels of the atmospheric river, the jet stream dipped south and steered a low-pressure system that was developing over the Pacific toward Southern California. The system then moved over the desert Southwest, bringing rain and flooding to southern Nevada and Arizona.",
-      "media_type": "video",
-      "media_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202.mp4",
-      "video_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202.mp4",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202_th.jpg?w=1440&h=960&fit=clip",
-      "image_alt": "Major Storm Soaks Southern California",
-      "instruments": [
-        "Model"
-      ],
-      "image_source": "Model",
-      "article_url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
-      "source": "NASA Earth Observatory",
-      "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202_th.jpg?fit=clip&w=1024&h=683",
-      "media_items": []
-    },
-    {
-      "title": "America’s First Homestead Claim",
-      "publication_date": "2026-12-03",
-      "display_date": "December 3, 2026",
-      "short_description": "The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.",
-      "abstract": "The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862. When viewed from above, one of the most distinctive features of the Great Plains region of the United States is the vast checkerboard pattern spread across large swaths of the landscape. But, ultimately, it was the Homestead Act of 1862, signed by President Abraham Lincoln, that helped turn the grid concept into a physical reality. Through that law, the U.S. government gave away more than 270 million acres of land—roughly 10% of the United States—via 1.6 million successful homestead claims, following the rectangular lot system. Historians credit the Homestead Act with having a profound impact on American landscapes and society, changing land ownership and migration patterns while helping turn the prairie into the breadbasket that it is today.",
-      "media_type": "image",
-      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america’s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg?w=720&h=480&fit=clip",
-      "video_url": "",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america’s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg?w=720&h=480&fit=clip",
-      "image_alt": "America’s First Homestead Claim",
-      "instruments": [
-        "Landsat 9 — OLI"
-      ],
-      "image_source": "Landsat 9 • OLI",
-      "article_url": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
-      "source": "NASA Earth Observatory",
-      "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america’s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg?fit=clip&w=720&h=480",
       "media_items": []
     }
   ]
