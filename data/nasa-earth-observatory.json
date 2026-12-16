@@ -1,9 +1,29 @@
 {
-  "generated_at": "2026-12-16T04:45:39+00:00",
+  "generated_at": "2026-12-16T19:56:10+00:00",
   "source_feed": "https://science.nasa.gov/feed/earth-observatory/image-of-the-day/",
   "source_archive": "https://science.nasa.gov/earth/earth-observatory/image-of-the-day/",
   "item_count": 7,
   "items": [
+    {
+      "title": "Aqua Satellite Eyes Punjab Fires",
+      "publication_date": "2026-12-16",
+      "display_date": "December 16, 2026",
+      "short_description": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
+      "abstract": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India. Monitoring the 2026 burning season has been particularly illuminating, NASA researchers say, because of the changing orbit of NASA’s Aqua satellite. “The later timing allowed Aqua to observe many late-afternoon fires in 2026 that it would have missed in earlier years,” said Hiren Jethva, a NASA and Morgan State University researcher who has closely tracked fires in the region for more than a decade. Jethva’s calculations show that Aqua’s MODIS made about 41,500 fire detections in Punjab between October 1 and November 28, 2026, compared with 4,900 for VIIRS (Visible Infrared Imaging Radiometer Suite), a similar sensor on the NOAA-20 satellite that makes observations at about 1 p.m. “We were fortunate this year to have a rare glimpse of late-afternoon fires because of Aqua’s changing orbit,” Jethva said.",
+      "media_type": "image",
+      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiacropburning_amo_20261108_th.jpg?w=1024",
+      "video_url": "",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiacropburning_amo_20261108_th.jpg?w=1024",
+      "image_alt": "Aqua Satellite Eyes Punjab Fires",
+      "instruments": [
+        "Aqua — MODIS"
+      ],
+      "image_source": "Aqua • MODIS",
+      "article_url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
+      "source": "NASA Earth Observatory",
+      "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiacropburning_amo_20261108_th.jpg?fit=clip&w=720&h=480",
+      "media_items": []
+    },
     {
       "title": "Many Shades of Lake Magadi",
       "publication_date": "2026-12-15",
@@ -52,9 +72,9 @@
       "short_description": "Separated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images.",
       "abstract": "Separated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images. In December 2026, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the imaginary line, spun clockwise. For example, in May 2022, cyclones Karim and Asani simultaneously spun on opposite sides of the equator. According to an advisory from the India Meteorological Department, Kaani, moving west-northwest, could strengthen as Bertrand moves southwest and the distance between the storms increases. Kaani, however, in the North Indian Ocean basin, is expected to cross the Maldives on December 11. Both ocean basins typically see tropical cyclone activity this time of year, with most storms in the South-West Indian Ocean occurring from mid-November through April.",
       "media_type": "image",
-      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/twin-cyclones,-opposite-spin/twincyclones_vir_20261210_th.jpg?w=1024",
+      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/twin-cyclones,-opposite-spin/twincyclones_vir_20261210_th.jpg?w=720&h=480&fit=clip",
       "video_url": "",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/twin-cyclones,-opposite-spin/twincyclones_vir_20261210_th.jpg?w=1024",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/twin-cyclones,-opposite-spin/twincyclones_vir_20261210_th.jpg?w=720&h=480&fit=clip",
       "image_alt": "Twin Cyclones Opposite Spin",
       "instruments": [
         "NOAA — 20 — VIIRS"
@@ -130,24 +150,6 @@
       "article_url": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/",
       "source": "NASA Earth Observatory",
       "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/flooding-along-the-saint-johns-river/floridaflood_vir_20251122_th.jpg?fit=clip&w=720&h=480",
-      "media_items": []
-    },
-    {
-      "title": "A Greener Anatahan",
-      "publication_date": "2026-12-07",
-      "display_date": "December 7, 2026",
-      "short_description": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
-      "abstract": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again. In May 2003, an astronaut on the International Space Station photographed brown ash pouring from Anatahan, a remote volcano in the Northern Mariana Islands, during its first documented eruption in historical times. Anatahan lies in the western Pacific Ocean, about 120 kilometers (75 miles) north of Saipan, the capital and most populous island of the Commonwealth of the Northern Mariana Islands. It sits near the middle of the Mariana Arc, a chain of islands and seamounts roughly 1,400 kilometers (900 miles) long in one of the most volcanically active places on Earth. Yet no one had recorded an eruption there until May 10, 2003, when the volcano roared to life. A nearby sister volcano, NE Anatahan, lies entirely underwater.",
-      "media_type": "image",
-      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940_th.jpg?w=720&h=480&fit=clip",
-      "video_url": "",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940_th.jpg?w=720&h=480&fit=clip",
-      "image_alt": "A Greener Anatahan",
-      "instruments": [],
-      "image_source": "NASA Earth observation",
-      "article_url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
-      "source": "NASA Earth Observatory",
-      "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940_th.jpg?fit=clip&w=720&h=480",
       "media_items": []
     }
   ]
