@@ -1,9 +1,29 @@
 {
-  "generated_at": "2026-12-16T19:56:10+00:00",
+  "generated_at": "2026-12-17T16:38:08+00:00",
   "source_feed": "https://science.nasa.gov/feed/earth-observatory/image-of-the-day/",
   "source_archive": "https://science.nasa.gov/earth/earth-observatory/image-of-the-day/",
   "item_count": 7,
   "items": [
+    {
+      "title": "Terra’s Parting Shot",
+      "publication_date": "2026-12-17",
+      "display_date": "December 17, 2026",
+      "short_description": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
+      "abstract": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere. This image on the left, acquired by Terra’s MODIS (Moderate Resolution Imaging Spectroradiometer) on February 24, 2000, was among the instrument’s first scenes and its first view of the Gulf Coast, shown here from the Texas Coastal Bend to the Mississippi River Delta. Terra’s ASTER (Advanced Spaceborne Thermal Emission and Reflection Radiometer) collected stereo imagery that scientists used to produce a global digital elevation model, while CERES (Clouds and the Earth’s Radiant Energy System) data allowed scientists to calculate how much energy Earth absorbs and radiates back to space. But Terra, designed as a six-year mission, leaves behind a nearly 27-year legacy of data that scientists can continue to access.",
+      "media_type": "image",
+      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra\\u2019s-parting-shot/terrafirstlast_tmo_20261130_th.jpg?w=1440&h=960&fit=clip",
+      "video_url": "",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra\\u2019s-parting-shot/terrafirstlast_tmo_20261130_th.jpg?w=1440&h=960&fit=clip",
+      "image_alt": "Terra’s Parting Shot",
+      "instruments": [
+        "Terra — MODIS"
+      ],
+      "image_source": "Terra • MODIS",
+      "article_url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+      "source": "NASA Earth Observatory",
+      "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra’s-parting-shot/terrafirstlast_tmo_20261130_th.jpg?fit=clip&w=1024&h=683",
+      "media_items": []
+    },
     {
       "title": "Aqua Satellite Eyes Punjab Fires",
       "publication_date": "2026-12-16",
@@ -129,27 +149,6 @@
       "article_url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
       "source": "NASA Earth Observatory",
       "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandidatefiresviirsonly_virs_20261023_th.jpg?fit=clip&w=1024&h=683",
-      "media_items": []
-    },
-    {
-      "title": "Flooding Along the Saint Johns River",
-      "publication_date": "2026-12-08",
-      "display_date": "December 8, 2026",
-      "short_description": "Two rounds of extreme November rain pushed Florida’s slow-draining river to record heights.",
-      "abstract": "Two rounds of extreme November rain pushed Florida’s slow-draining river to record heights. A week after two bouts of extreme rain hit Florida in November 2026, parts of the Saint Johns River were still rising. Two rounds of extreme rain soaked parts of Florida in November, first at the start of the month with slow-moving storms, followed by another round of storms that stalled along the coast beginning on November 17. Much of that rain fell over the Saint Johns River’s headwaters in east-central Florida. The river near Cocoa crested at 18.77 feet on November 21, according to National Weather Service (NWS) gauge height data. After one week into December, the Saint Johns River was still in major flood stage at all five NWS gauges between Cocoa and Astor.",
-      "media_type": "image",
-      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/flooding-along-the-saint-johns-river/floridaflood_vir_20251122_th.jpg?w=720&h=480&fit=clip",
-      "video_url": "",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/flooding-along-the-saint-johns-river/floridaflood_vir_20251122_th.jpg?w=720&h=480&fit=clip",
-      "image_alt": "Flooding Along the Saint Johns River",
-      "instruments": [
-        "NOAA — 20 — VIIRS",
-        "NOAA — 21 — VIIRS"
-      ],
-      "image_source": "NOAA • 20 • VIIRS · NOAA • 21 • VIIRS",
-      "article_url": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/",
-      "source": "NASA Earth Observatory",
-      "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/flooding-along-the-saint-johns-river/floridaflood_vir_20251122_th.jpg?fit=clip&w=720&h=480",
       "media_items": []
     }
   ]
