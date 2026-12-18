@@ -1,9 +1,29 @@
 {
-  "generated_at": "2026-12-17T16:38:08+00:00",
+  "generated_at": "2026-12-18T16:16:28+00:00",
   "source_feed": "https://science.nasa.gov/feed/earth-observatory/image-of-the-day/",
   "source_archive": "https://science.nasa.gov/earth/earth-observatory/image-of-the-day/",
   "item_count": 7,
   "items": [
+    {
+      "title": "A Gold View of the Blue Planet",
+      "publication_date": "2026-12-18",
+      "display_date": "December 18, 2026",
+      "short_description": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
+      "abstract": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet. In September 2027, two identical fridge-sized spacecraft, Blue and Gold, will settle into orbit around the Red Planet, where they will study how space weather affects Mars’ unique hybrid magnetosphere. After launching in November 2025, the ESCAPADE spacecraft spent about a year in a “loiter” orbit looping around Lagrange point 2. Then in November 2026, they swung back past Earth and performed a trans-Mars injection burn that increased their speeds by 1,000 miles (1,600 kilometers) per hour, or 6.3 miles per second, helping Earth’s gravity to slingshot the twin spacecraft away from Earth and toward Mars. After a 10-month cruise, Blue and Gold will arrive in orbit around Mars and begin science operations.",
+      "media_type": "image",
+      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_ir_20261109_th.jpg?w=720&h=480&fit=clip",
+      "video_url": "",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_ir_20261109_th.jpg?w=720&h=480&fit=clip",
+      "image_alt": "A Gold View of the Blue Planet",
+      "instruments": [
+        "Photograph"
+      ],
+      "image_source": "Photography",
+      "article_url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+      "source": "NASA Earth Observatory",
+      "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_ir_20261109_th.jpg?fit=clip&w=720&h=480",
+      "media_items": []
+    },
     {
       "title": "Terra’s Parting Shot",
       "publication_date": "2026-12-17",
@@ -125,30 +145,6 @@
       "article_url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
       "source": "NASA Earth Observatory",
       "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/drought-and-then-deluge-for-the-four-corners/fourcorner_grc_20261207_th.jpg?fit=clip&w=1024&h=683",
-      "media_items": []
-    },
-    {
-      "title": "Hunting for Hidden Fires in the Amazon",
-      "publication_date": "2026-12-09",
-      "display_date": "December 9, 2026",
-      "short_description": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.",
-      "abstract": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot. As unusually severe fires charred rainforests in Brazil’s Santarém region in western Pará during the 2026 dry season, NASA scientists supplemented key fire-monitoring systems by searching for hidden fires. By scrutinizing satellite data, they located tens of thousands of “candidate” fires that are smaller, cooler, and harder to identify than those reported by automated detection systems. Shi Jun Wee, a doctoral candidate at the University of Maryland, is focusing on a similar technique to locate additional fires detected by sensors on Landsat and Sentinel-2, using a combined dataset known as HLS (Harmonized Landsat Sentinel-2). The scientists emphasized that the raw number of fire hotspots detected is not the only important metric to track.",
-      "media_type": "image",
-      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandidatefiresviirsonly_virs_20261023_th.jpg?w=1440&h=960&fit=clip",
-      "video_url": "",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandidatefiresviirsonly_virs_20261023_th.jpg?w=1440&h=960&fit=clip",
-      "image_alt": "Hunting for Hidden Fires in the Amazon",
-      "instruments": [
-        "JPSS — 1 — VIIRS",
-        "Landsat 8 — OLI",
-        "Landsat 9 — OLI",
-        "NOAA — 21 — VIIRS",
-        "Suomi NPP — VIIRS"
-      ],
-      "image_source": "JPSS • 1 • VIIRS · Landsat 8 • OLI · Landsat 9 • OLI · NOAA • 21 • VIIRS · Suomi NPP • VIIRS",
-      "article_url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
-      "source": "NASA Earth Observatory",
-      "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandidatefiresviirsonly_virs_20261023_th.jpg?fit=clip&w=1024&h=683",
       "media_items": []
     }
   ]
