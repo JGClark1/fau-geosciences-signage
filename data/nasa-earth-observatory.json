@@ -1,9 +1,29 @@
 {
-  "generated_at": "2026-12-28T20:50:29+00:00",
+  "generated_at": "2026-12-29T18:04:25+00:00",
   "source_feed": "https://science.nasa.gov/feed/earth-observatory/image-of-the-day/",
   "source_archive": "https://science.nasa.gov/earth/earth-observatory/image-of-the-day/",
   "item_count": 7,
   "items": [
+    {
+      "title": "Counting Down to 2027: Three",
+      "publication_date": "2026-12-29",
+      "display_date": "December 29, 2026",
+      "short_description": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
+      "abstract": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015. Editor’s note: Today’s story is part of a countdown to 2027, which features satellite images of natural phenomena that happen to be shaped like numbers. The image above was cropped from the edge of a scene first published on April 10, 2015. In the image from April 2, 2015 (left), snow blanketed the surrounding landscape, but the lava field (black) remained warm enough to prevent significant accumulation. For comparison, the second image shows Holuhraun on September 6, 2014, in the early days of the eruption. Since August 2014, the eruption has produced a lava field that covers 85 square kilometers (33 square miles). The eruption created a number of features—the lava field and several craters—that local authorities are now in the process of naming.",
+      "media_type": "image",
+      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--three/countdownthree_oli_20140906_th.jpg?w=1024",
+      "video_url": "",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--three/countdownthree_oli_20140906_th.jpg?w=1024",
+      "image_alt": "Counting Down to 2027: Three",
+      "instruments": [
+        "Landsat 8 — OLI"
+      ],
+      "image_source": "Landsat 8 • OLI",
+      "article_url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+      "source": "NASA Earth Observatory",
+      "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--three/countdownthree_oli_20140906_th.jpg?fit=clip&w=720&h=480",
+      "media_items": []
+    },
     {
       "title": "Counting Down to 2027: Four",
       "publication_date": "2026-12-28",
@@ -123,26 +143,6 @@
       "article_url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
       "source": "NASA Earth Observatory",
       "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california’s-coastal-waters/marineheatwave_mur_20261209_th.jpg?fit=clip&w=1024&h=683",
-      "media_items": []
-    },
-    {
-      "title": "Twin Cyclones, Opposite Spin",
-      "publication_date": "2026-12-11",
-      "display_date": "December 11, 2026",
-      "short_description": "Separated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images.",
-      "abstract": "Separated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images. In December 2026, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the imaginary line, spun clockwise. For example, in May 2022, cyclones Karim and Asani simultaneously spun on opposite sides of the equator. According to an advisory from the India Meteorological Department, Kaani, moving west-northwest, could strengthen as Bertrand moves southwest and the distance between the storms increases. Kaani, however, in the North Indian Ocean basin, is expected to cross the Maldives on December 11. Both ocean basins typically see tropical cyclone activity this time of year, with most storms in the South-West Indian Ocean occurring from mid-November through April.",
-      "media_type": "image",
-      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/twin-cyclones,-opposite-spin/twincyclones_vir_20261210_th.jpg?w=720&h=480&fit=clip",
-      "video_url": "",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/twin-cyclones,-opposite-spin/twincyclones_vir_20261210_th.jpg?w=720&h=480&fit=clip",
-      "image_alt": "Twin Cyclones Opposite Spin",
-      "instruments": [
-        "NOAA — 20 — VIIRS"
-      ],
-      "image_source": "NOAA • 20 • VIIRS",
-      "article_url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
-      "source": "NASA Earth Observatory",
-      "archive_thumbnail_url": "https://science.nasa.gov/earth/earth-observatory/image-of-the-day/-opposite-spin/twincyclones_vir_20261210_th.jpg?fit=clip&w=720&h=480",
       "media_items": []
     }
   ]
