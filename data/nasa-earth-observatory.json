@@ -1,9 +1,29 @@
 {
-  "generated_at": "2026-12-29T18:04:25+00:00",
+  "generated_at": "2026-12-30T17:41:56+00:00",
   "source_feed": "https://science.nasa.gov/feed/earth-observatory/image-of-the-day/",
   "source_archive": "https://science.nasa.gov/earth/earth-observatory/image-of-the-day/",
   "item_count": 7,
   "items": [
+    {
+      "title": "Counting Down to 2027: Two",
+      "publication_date": "2026-12-30",
+      "display_date": "December 30, 2026",
+      "short_description": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
+      "abstract": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula. Dark and light sediments swirl around in the center of Lake Skadar (also known as Lake Shkodra), the largest lake on the Balkan Peninsula. Lake Skadar is a karst lake that straddles the border of Montenegro and Albania. The swirling plume in the center of the lake is likely the mixing of sediment that has been transported downstream from higher elevations via snow-melt water and other mountain runoff. Smaller river deltas along the northern edges of the lake also contribute sediment. As with many large freshwater lakes near cities, many of the native plants and animals in Lake Skadar became endangered due to human activity.",
+      "media_type": "image",
+      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353_th.jpg?w=1024",
+      "video_url": "",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353_th.jpg?w=1024",
+      "image_alt": "Counting Down to 2027: Two",
+      "instruments": [
+        "ISS — Digital Camera"
+      ],
+      "image_source": "ISS • Digital Camera",
+      "article_url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+      "source": "NASA Earth Observatory",
+      "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353_th.jpg?fit=clip&w=720&h=480",
+      "media_items": []
+    },
     {
       "title": "Counting Down to 2027: Three",
       "publication_date": "2026-12-29",
@@ -91,9 +111,9 @@
       "short_description": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
       "abstract": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India. Monitoring the 2026 burning season has been particularly illuminating, NASA researchers say, because of the changing orbit of NASA’s Aqua satellite. “The later timing allowed Aqua to observe many late-afternoon fires in 2026 that it would have missed in earlier years,” said Hiren Jethva, a NASA and Morgan State University researcher who has closely tracked fires in the region for more than a decade. Jethva’s calculations show that Aqua’s MODIS made about 41,500 fire detections in Punjab between October 1 and November 28, 2026, compared with 4,900 for VIIRS (Visible Infrared Imaging Radiometer Suite), a similar sensor on the NOAA-20 satellite that makes observations at about 1 p.m. “We were fortunate this year to have a rare glimpse of late-afternoon fires because of Aqua’s changing orbit,” Jethva said.",
       "media_type": "image",
-      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiacropburning_amo_20261108_th.jpg?w=1024",
+      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiacropburning_amo_20261108_th.jpg?w=720&h=480&fit=clip",
       "video_url": "",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiacropburning_amo_20261108_th.jpg?w=1024",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiacropburning_amo_20261108_th.jpg?w=720&h=480&fit=clip",
       "image_alt": "Aqua Satellite Eyes Punjab Fires",
       "instruments": [
         "Aqua — MODIS"
@@ -123,26 +143,6 @@
       "article_url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
       "source": "NASA Earth Observatory",
       "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagadi_oli2_20261213_th.jpg?fit=clip&w=1024&h=683",
-      "media_items": []
-    },
-    {
-      "title": "Record Heat in California’s Coastal Waters",
-      "publication_date": "2026-12-14",
-      "display_date": "December 14, 2026",
-      "short_description": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
-      "abstract": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs. Since December 2025, scientists have been monitoring a marine heat wave —defined as a period of five or more days when sea surface temperatures are warmer than 90% of previous observations for the time of year— off Southern California’s coast. Analysis of satellite observations and data collected at monitoring stations along the California coast illustrates the scale and intensity of the marine heat throughout 2026. El Niño conditions can also suppress upwelling of the cool, nutrient-rich waters that form the foundation of the region’s fisheries, and higher bottom temperatures affect many fish, shellfish, and squid species. As of early December, NOAA forecasts indicate the marine heat wave off the California coast is highly likely to extend through early 2027.",
-      "media_type": "image",
-      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california\\u2019s-coastal-waters/marineheatwave_mur_20261209_th.jpg?w=1440&h=960&fit=clip",
-      "video_url": "",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california\\u2019s-coastal-waters/marineheatwave_mur_20261209_th.jpg?w=1440&h=960&fit=clip",
-      "image_alt": "Record Heat in California’s Coastal Waters",
-      "instruments": [
-        "Model"
-      ],
-      "image_source": "Model",
-      "article_url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
-      "source": "NASA Earth Observatory",
-      "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california’s-coastal-waters/marineheatwave_mur_20261209_th.jpg?fit=clip&w=1024&h=683",
       "media_items": []
     }
   ]
