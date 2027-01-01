@@ -1,9 +1,34 @@
 {
-  "generated_at": "2026-12-31T17:55:26+00:00",
+  "generated_at": "2027-01-01T18:15:36+00:00",
   "source_feed": "https://science.nasa.gov/feed/earth-observatory/image-of-the-day/",
   "source_archive": "https://science.nasa.gov/earth/earth-observatory/image-of-the-day/",
   "item_count": 7,
   "items": [
+    {
+      "title": "2027 and Still Counting",
+      "publication_date": "2027-01-01",
+      "display_date": "January 1, 2027",
+      "short_description": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
+      "abstract": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own. Editor’s note: Today’s story concludes our countdown to 2027, a series that featured satellite images of natural phenomena that happen to be shaped like numbers. Line them up, and you get 2027. (Note that the images have been cropped and rotated, and the dual cyclone scene was flipped from its original form.) The countdown to the new year may be over, but Earth will keep writing its own numbers. The new year brings milestone numbers, too, including the anniversaries of some key satellite missions. Overlapping missions, from TOPEX/Poseidon through the Sentinel-6 satellites, have since built a continuous record of Earth’s sea surface heights, letting scientists compare how that event unfolded with those that have followed—including the strong-to-very-strong El Niño still underway as 2027 begins.",
+      "media_type": "image",
+      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/2027-and-still-counting/newyears2027_amo_vir_iss_oli_20260306_th.jpg?w=1440&h=960&fit=clip",
+      "video_url": "",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/2027-and-still-counting/newyears2027_amo_vir_iss_oli_20260306_th.jpg?w=1440&h=960&fit=clip",
+      "image_alt": "2027 and Still Counting",
+      "instruments": [
+        "Aqua — MODIS",
+        "Landsat 8 — OLI",
+        "Landsat 9 — OLI",
+        "NOAA — 20 — VIIRS",
+        "Terra — MODIS",
+        "Photograph"
+      ],
+      "image_source": "Aqua • MODIS · Landsat 8 • OLI · Landsat 9 • OLI · NOAA • 20 • VIIRS · Terra • MODIS · Photography",
+      "article_url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+      "source": "NASA Earth Observatory",
+      "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/2027-and-still-counting/newyears2027_amo_vir_iss_oli_20260306_th.jpg?fit=clip&w=1024&h=683",
+      "media_items": []
+    },
     {
       "title": "Counting Down to 2027: One",
       "publication_date": "2026-12-31",
@@ -51,9 +76,9 @@
       "short_description": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
       "abstract": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015. Editor’s note: Today’s story is part of a countdown to 2027, which features satellite images of natural phenomena that happen to be shaped like numbers. The image above was cropped from the edge of a scene first published on April 10, 2015. In the image from April 2, 2015 (left), snow blanketed the surrounding landscape, but the lava field (black) remained warm enough to prevent significant accumulation. For comparison, the second image shows Holuhraun on September 6, 2014, in the early days of the eruption. Since August 2014, the eruption has produced a lava field that covers 85 square kilometers (33 square miles). The eruption created a number of features—the lava field and several craters—that local authorities are now in the process of naming.",
       "media_type": "image",
-      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--three/countdownthree_oli_20140906_th.jpg?w=1024",
+      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--three/countdownthree_oli_20140906_th.jpg?w=720&h=480&fit=clip",
       "video_url": "",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--three/countdownthree_oli_20140906_th.jpg?w=1024",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--three/countdownthree_oli_20140906_th.jpg?w=720&h=480&fit=clip",
       "image_alt": "Counting Down to 2027: Three",
       "instruments": [
         "Landsat 8 — OLI"
@@ -122,26 +147,6 @@
       "article_url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
       "source": "NASA Earth Observatory",
       "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra’s-parting-shot/terrafirstlast_tmo_20261130_th.jpg?fit=clip&w=1024&h=683",
-      "media_items": []
-    },
-    {
-      "title": "Aqua Satellite Eyes Punjab Fires",
-      "publication_date": "2026-12-16",
-      "display_date": "December 16, 2026",
-      "short_description": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
-      "abstract": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India. Monitoring the 2026 burning season has been particularly illuminating, NASA researchers say, because of the changing orbit of NASA’s Aqua satellite. “The later timing allowed Aqua to observe many late-afternoon fires in 2026 that it would have missed in earlier years,” said Hiren Jethva, a NASA and Morgan State University researcher who has closely tracked fires in the region for more than a decade. Jethva’s calculations show that Aqua’s MODIS made about 41,500 fire detections in Punjab between October 1 and November 28, 2026, compared with 4,900 for VIIRS (Visible Infrared Imaging Radiometer Suite), a similar sensor on the NOAA-20 satellite that makes observations at about 1 p.m. “We were fortunate this year to have a rare glimpse of late-afternoon fires because of Aqua’s changing orbit,” Jethva said.",
-      "media_type": "image",
-      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiacropburning_amo_20261108_th.jpg?w=720&h=480&fit=clip",
-      "video_url": "",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiacropburning_amo_20261108_th.jpg?w=720&h=480&fit=clip",
-      "image_alt": "Aqua Satellite Eyes Punjab Fires",
-      "instruments": [
-        "Aqua — MODIS"
-      ],
-      "image_source": "Aqua • MODIS",
-      "article_url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
-      "source": "NASA Earth Observatory",
-      "archive_thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiacropburning_amo_20261108_th.jpg?fit=clip&w=720&h=480",
       "media_items": []
     }
   ]
