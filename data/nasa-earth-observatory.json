@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:15:36+00:00",
+  "generated_at": "2027-01-02T16:56:07+00:00",
   "source_feed": "https://science.nasa.gov/feed/earth-observatory/image-of-the-day/",
   "source_archive": "https://science.nasa.gov/earth/earth-observatory/image-of-the-day/",
   "item_count": 7,
@@ -56,9 +56,9 @@
       "short_description": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
       "abstract": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula. Dark and light sediments swirl around in the center of Lake Skadar (also known as Lake Shkodra), the largest lake on the Balkan Peninsula. Lake Skadar is a karst lake that straddles the border of Montenegro and Albania. The swirling plume in the center of the lake is likely the mixing of sediment that has been transported downstream from higher elevations via snow-melt water and other mountain runoff. Smaller river deltas along the northern edges of the lake also contribute sediment. As with many large freshwater lakes near cities, many of the native plants and animals in Lake Skadar became endangered due to human activity.",
       "media_type": "image",
-      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353_th.jpg?w=1024",
+      "media_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353_th.jpg?w=720&h=480&fit=clip",
       "video_url": "",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353_th.jpg?w=1024",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353_th.jpg?w=720&h=480&fit=clip",
       "image_alt": "Counting Down to 2027: Two",
       "instruments": [
         "ISS — Digital Camera"
